@@ -1,0 +1,30 @@
+*{
+    font-family: 'Montserrat', sans-serif ;
+}
+
+.bg-primary{
+    /* background-color: #13283d !important; */
+    background: linear-gradient(90deg, rgba(19,40,61,1) 0%, rgba(2,0,36,1) 100%);
+}
+.progress{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.posgress-bar{
+    background-color: white;
+}
+
+header .img-fluid{
+    width: 140;
+    height: 250px;
+}
+.card{
+    transition: transform 0.3s ease, box-shadown 0.3s ease;
+}
+.card:hover{
+    transform: translate(-15px);
+    box-shadow: 0 10px 20px rgb(0, 0, 0,0.1);
+}
+
+#contacto ul a{
+    text-decoration: none;
+}
